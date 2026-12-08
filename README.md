@@ -45,6 +45,7 @@ See also / Siehe auch:
 - https://mxtoolbox.com/supertool
 - https://mxtoolbox.com/dmarc/dmarc-email-tools SPF DKIM DMARC
 - https://dmarcly.com/tools/ SPF DKIM DMARC
+- https://looksgoods.de/spf-dkim-dmarc-check/ SPF DKIM DMARC (deutsch, mit Zählung der SPF-DNS-Lookups)
 - https://www.mail-tester.com/
 - https://www.emailchecky.com/en/
 - https://ssl-tools.net/
